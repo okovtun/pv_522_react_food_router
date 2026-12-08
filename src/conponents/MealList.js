@@ -12,7 +12,7 @@ function MealList(props)
 					meal =>
 					{
 						//console.log(meal);
-						<Meal meal={meal} />
+						return <Meal {...meal} />
 						//<Meal key={meal.idMeal} {...meal} />
 					}
 				)
