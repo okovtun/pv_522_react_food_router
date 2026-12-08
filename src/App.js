@@ -5,7 +5,8 @@ import Layout	from './pages/Layout';
 import Home		from './pages/Home';
 import About	from './pages/About';
 import Contacts	from './pages/Contacts';
-import NotFound	from './pages/NotFound';
+import NotFound from './pages/NotFound';
+import Category from './pages/Category';
 
 function App()
 {
@@ -21,6 +22,7 @@ function App()
 					<Route index element={<Home />} />
 					<Route path="about" element={<About about={ ABOUT } /> } />
 					<Route path="contacts" element={ <Contacts /> } />
+					<Route path="category/:name" element={ <Category /> } />
 					<Route path="*" element={ <NotFound /> } />
 				</Route>
 			</Routes>	

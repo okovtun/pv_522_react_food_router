@@ -1,3 +1,14 @@
-﻿body
+﻿.card
 {
+	text-align: center;
+	margin: 24px;
+	padding: 24px;
+	width: 300px;
+	border-radius: 8px;
+	box-shadow: 0px 0px 24px 0px gray;
 }
+
+	.card > img
+	{
+		width: 91%;
+	}

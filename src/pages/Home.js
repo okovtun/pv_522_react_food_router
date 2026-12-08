@@ -5,6 +5,14 @@ import CategoryList from '../conponents/CategoryList';
 function Home()
 {
 	const [catalog, setCatalog] = useState([]);
+	//getAllCategories().then
+	//(
+	//	(data) =>
+	//	{
+	//		setCatalog(data.categories);
+	//	}
+	//)
+	////////////////////////////////////////
 	useEffect
 	(
 		() =>
