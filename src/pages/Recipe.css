@@ -1,1 +1,43 @@
-﻿
+﻿.recipe-header
+{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	flex-wrap:wrap;
+}
+.recipe-brief
+{
+	width:50%;
+}
+.recipe-image
+{
+	width:30%;
+	min-width:300px;
+	object-fit:contain;
+	margin: auto auto;
+}
+table
+{
+	min-width:300px;
+	border:solid 2px;
+	width:80%;
+	margin:8px auto;
+}
+th
+{
+	text-align:left;
+}
+thead > tr > th
+{
+	padding:8px;
+}
+/*
+	N-й ......
+	N-th Child
+	even - четное число;
+	odd  - нечетное число;
+*/
+tbody>tr:nth-child(odd)
+{
+	background-color:aquamarine;
+}
